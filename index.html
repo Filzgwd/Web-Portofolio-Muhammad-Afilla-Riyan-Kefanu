@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Portfolio - Muhammad Afilla Riyan Kefanu</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:#020617;
+position:sticky;
+top:0;
+}
+
+nav h2{
+color:#38bdf8;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+cursor:pointer;
+}
+
+
+.hero{
+height:65vh; 
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 10%;
+text-align:left;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:10px;
+}
+
+.hero span{
+color:#38bdf8;
+}
+
+.hero p{
+max-width:500px;
+opacity:0.8;
+}
+
+.hero-image img{
+width:300px;
+height:300px;
+border-radius:50%;
+object-fit:cover;
+border:4px solid #38bdf8;
+box-shadow:0 0 20px rgba(56, 189, 248, 0.3);
+}
+
+/* SECTION */
+
+section{
+padding:80px 10%;
+}
+
+.title{
+text-align:left;
+margin-bottom:40px;
+font-size:30px;
+color:#38bdf8;
+margin-left:0;
+}
+
+/* ABOUT */
+
+.about{
+text-align:left;
+max-width:75%;
+margin:0 10% 0 0;
+line-height:1.6;
+}
+
+#about{
+margin-top:-80px;
+}
+
+/* SKILLS */
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:20px;
+}
+
+.skill{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+text-align:center;
+}
+
+/* PROJECT */
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.project{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+line-height:2;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+margin-top:40px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+  nav {
+    padding: 20px 5%;
+  }
+  
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  nav ul li {
+    margin-left: 0;
+  }
+  
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    height: auto;
+    padding: 80px 5%;
+  }
+  
+  .hero h1 {
+    font-size: 40px;
+  }
+  
+  .hero-image img {
+    width: 200px;
+    height: 200px;
+  }
+  
+  .about {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+  
+  .skills {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  }
+  
+  .projects {
+    grid-template-columns: 1fr;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+<h2>Portofolio</h2>
+<ul>
+<li><a onclick="scrollToSection('about')">About</a></li>
+<li><a onclick="scrollToSection('skills')">Skills</a></li>
+<li><a onclick="scrollToSection('projects')">Projects</a></li>
+<li><a onclick="scrollToSection('contact')">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+
+<div class="hero">
+
+<div class="hero-text">
+<h1>Hello, I'm <span>Muhammad Afilla Riyan Kefanu</span></h1>
+
+<p>
+Informatics Management Student who loves Graphic Design, Visual Creativity, and Web Development.
+</p>
+</div>
+
+<div class="hero-image">
+<img src="profile.jpg.jpeg" alt="Foto Profil">
+</div>
+
+</div>
+
+<!-- BIOGRAPHY -->
+
+<section id="about">
+
+<h2 class="title">About me</h2>
+
+<p class="about">
+Saya seorang mahasiswa semester 6 pada program studi D4 Manajemen Informatika di Universitas Negeri Surabaya yang memiliki rasa ingin tahu yang tinggi dan semangat belajar yang besar. Dengan minat yang besar pada UI/UX Design dan Web Development. Saya aktif berpartisipasi dalam organisasi yang mengembangkan keterampilan, kerja tim, kepemimpinan, dan komunikasi. Saya memperkuat minat saya dalam desain UI/UX, analisis data, pemasaran digital, dan pengembangan web. Keahlian saya terletak pada pengetahuan dan keterampilan dalam berbagai perangkat lunak komputer, seperti MS Office, Figma, Canva, dan bahasa pemrograman.
+</p>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h2 class="title">Skills</h2>
+
+<div class="skills">
+
+<div class="skill">Graphic Design</div>
+<div class="skill">Photoshop</div>
+<div class="skill">Illustrator</div>
+<div class="skill">HTML</div>
+<div class="skill">JavaScript</div>
+<div class="skill">UI Design</div>
+
+</div>
+
+</section>
+
+<!-- PROJECT -->
+
+<section id="projects">
+
+<h2 class="title">Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<h3>Poster Design</h3>
+<p>Creative poster design for digital media.</p>
+</div>
+
+<div class="project">
+<h3>Typography Design</h3>
+<p>Custom typography artwork.</p>
+</div>
+
+<div class="project">
+<h3>Web Portfolio</h3>
+<p>Portfolio website using HTML and JavaScript.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2 class="title">Contact</h2>
+
+<div class="contact">
+
+<p>Email : filariyan@email.com</p>
+<p>Instagram : @filzgwd</p>
+<p>Github : github.com/filzgwd</p>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Muhammad Afilla Riyan Kefanu</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
